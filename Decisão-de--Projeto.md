@@ -1,0 +1,2 @@
+# Welcome to the OportunIT wiki!
+Primeiro definimos o projeto por meio de pesquisas dentro da área de hortas verticais e plantações oceânicas que tenham dificuldades em relações a temperatura, quando foi decidido, procuramos nos empenhar em apenas um tipo de alga: a Alvarrezi, que é utilizada no meio cosmético, farmacêutico, fertilizantes e alimentício.
